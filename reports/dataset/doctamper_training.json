@@ -1,0 +1,43 @@
+{
+  "dataset": "D:\\Mini Project\\dataset\\DocTamperV1-TrainingSet",
+  "usable_samples": 1000,
+  "training_samples": 800,
+  "validation_samples": 200,
+  "epochs": 5,
+  "image_size": 256,
+  "device": "cuda",
+  "best_validation_dice": 5.286221149702896e-10,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.1800020657852292,
+      "validation_loss": 0.08564505606889725,
+      "validation_dice": 5.286221149702896e-10
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.09097020473331213,
+      "validation_loss": 0.0801976178586483,
+      "validation_dice": 5.286221149702896e-10
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.08322377808392048,
+      "validation_loss": 0.07160052955150605,
+      "validation_dice": 5.286221149702896e-10
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.07894562605768442,
+      "validation_loss": 0.07125460624694824,
+      "validation_dice": 5.286221149702896e-10
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.07765081532299518,
+      "validation_loss": 0.06907310903072357,
+      "validation_dice": 5.286221149702896e-10
+    }
+  ],
+  "note": "Initial subset experiment. Validation uses a random split of the training database. Evaluate on the separate official test set before drawing conclusions about generalization."
+}

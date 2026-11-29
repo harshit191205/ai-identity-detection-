@@ -1,0 +1,4 @@
+
+image_path,label,group_id,source
+raw/genuine/example_genuine_001.png,genuine,doc_001,authorized_demo
+raw/manipulated/example_manipulated_001.png,manipulated,doc_002,authorized_demo
